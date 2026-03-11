@@ -1,0 +1,11 @@
+{
+  "name": "workhorse",
+  "version": "0.1.0",
+  "description": "Local agent task runner",
+  "type": "module",
+  "scripts": {},
+  "dependencies": {
+    "grammy": "^1.31.2",
+    "@mariozechner/pi-coding-agent": "^0.57.1"
+  }
+}
